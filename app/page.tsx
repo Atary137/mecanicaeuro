@@ -15,9 +15,9 @@ export default function Home() {
         <main>
           <Hero />
           <TrustBanner />
-          <article id="servicos">
+          <section id="servicos">
             <ServicesGrid />
-          </article>
+          </section>
         </main>
         <LocationFooter />
         <FloatingWhatsApp />
