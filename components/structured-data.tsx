@@ -2,39 +2,34 @@ export function StructuredData() {
   const localBusinessSchema = {
     "@context": "https://schema.org",
     "@type": "AutoRepair",
-    "@id": "https://mecanicaeuro.com.br/#organization",
+    "@id": "https://www.mecanicaeuro.com.br/#organization",
     "name": "Mecânica Euro",
     "alternateName": "Euro Mecânica Automotiva",
     "description": "Oficina mecânica especializada em veículos nacionais e importados em São José dos Pinhais, Paraná. Diagnóstico computadorizado, revisão geral, suspensão, freios, troca de óleo e mais. Atendimento desde 2008.",
-    "url": "https://mecanicaeuro.com.br",
+    "url": "https://www.mecanicaeuro.com.br",
     "telephone": "+55-41-99949-1129",
     "priceRange": "$$",
     "currenciesAccepted": "BRL",
     "paymentAccepted": "Dinheiro, Cartão de Crédito, Cartão de Débito, PIX",
-    "image": "https://mecanicaeuro.com.br/images/logo-euro.png",
-    "logo": "https://mecanicaeuro.com.br/images/logo-euro.png",
+    "image": "https://www.mecanicaeuro.com.br/images/logo-euro.png",
+    "logo": "https://www.mecanicaeuro.com.br/images/logo-euro.png",
     "foundingDate": "2008",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Avenida Rui Barbosa, 10703",
       "addressLocality": "São José dos Pinhais",
       "addressRegion": "PR",
-      "postalCode": "83040-550",
-      "addressCountry": "BR",
-      "areaServed": {
-        "@type": "GeoCircle",
-        "geoMidpoint": {
-          "@type": "GeoCoordinates",
-          "latitude": -25.537095,
-          "longitude": -49.187992
-        },
-        "geoRadius": "50000"
-      }
+      "postalCode": "83025-010",
+      "addressCountry": "BR"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "São José dos Pinhais"
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": -25.537095,
-      "longitude": -49.187992
+      "latitude": -25.55095513874384,
+      "longitude": -49.20828015481486
     },
     "openingHoursSpecification": [
       {
@@ -114,29 +109,11 @@ export function StructuredData() {
     "@context": "https://schema.org",
     "@type": "WebSite",
     "name": "Mecânica Euro",
-    "url": "https://mecanicaeuro.com.br",
+    "url": "https://www.mecanicaeuro.com.br",
     "description": "Oficina mecânica especializada em veículos nacionais e importados em São José dos Pinhais, Paraná.",
     "publisher": {
-      "@id": "https://mecanicaeuro.com.br/#organization"
-    },
-    "potentialAction": {
-      "@type": "SearchAction",
-      "target": "https://mecanicaeuro.com.br/?s={search_term_string}",
-      "query-input": "required name=search_term_string"
+      "@id": "https://www.mecanicaeuro.com.br/#organization"
     }
-  }
-
-  const breadcrumbSchema = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      {
-        "@type": "ListItem",
-        "position": 1,
-        "name": "Início",
-        "item": "https://mecanicaeuro.com.br"
-      }
-    ]
   }
 
   return (
@@ -148,10 +125,6 @@ export function StructuredData() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
     </>
   )
