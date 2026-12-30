@@ -58,7 +58,7 @@ export function ServicesGrid() {
             Nossos <span className="text-primary">Serviços</span>
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">
-            Qualidade e tecnologia para nacionais e importados. Diagnóstico preciso e manutenção completa.
+            Qualidade e tecnologia para nacionais e importados em São José dos Pinhais. Diagnóstico preciso e manutenção completa.
           </p>
         </motion.div>
 
