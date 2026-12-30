@@ -31,13 +31,17 @@ export function Hero() {
           transition={{ duration: 0.8, delay: 0.2 }}
           className="max-w-4xl mx-auto"
         >
+          <p className="text-xl md:text-2xl font-extrabold tracking-[0.2em] uppercase text-primary mb-3">
+            Mecânica Euro
+          </p>
+
           <h1 id="hero-heading" className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground mb-6 leading-tight text-balance">
             Oficina Mecânica em{" "}
             <span className="text-primary">São José dos Pinhais</span>
           </h1>
 
           <p className="text-lg md:text-xl text-muted-foreground mb-10 max-w-2xl mx-auto text-pretty">
-            Mecânica Euro: especialistas em veículos nacionais e importados desde 2008. Diagnóstico computadorizado, revisão, freios, suspensão e troca de óleo.
+            Especialistas em veículos nacionais e importados desde 2008. Diagnóstico computadorizado, revisão, freios, suspensão e troca de óleo.
           </p>
 
           <motion.div
